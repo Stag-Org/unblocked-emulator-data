@@ -356,5 +356,56 @@
       "mimeType": "video/VP9",
       "sdpFmtpLine": "profile-id=2"
     }
-  ]
+  ],
+  "mediaCapabilities": {
+    "decoding": {
+      "h264-1080p": "supported=true;smooth=true;powerEfficient=true",
+      "hevc-1080p": "supported=true;smooth=true;powerEfficient=true",
+      "vp9-1080p": "supported=true;smooth=true;powerEfficient=true",
+      "av1-1080p": "supported=true;smooth=true;powerEfficient=true",
+      "aac": "supported=true;smooth=true;powerEfficient=true",
+      "opus": "supported=true;smooth=true;powerEfficient=true",
+      "flac": "supported=true;smooth=true;powerEfficient=true"
+    },
+    "encoding": {
+      "webrtc-h264": "supported=true;smooth=true;powerEfficient=false",
+      "webrtc-vp8": "supported=true;smooth=true;powerEfficient=false",
+      "webrtc-vp9": "supported=true;smooth=true;powerEfficient=false",
+      "webrtc-av1": "supported=true;smooth=true;powerEfficient=false"
+    }
+  },
+  "webCodecs": {
+    "VideoDecoder": {
+      "h264": "true",
+      "hevc": "true",
+      "vp8": "true",
+      "vp9": "true",
+      "av1": "true"
+    },
+    "VideoEncoder": {
+      "h264": "true",
+      "hevc": "true",
+      "vp8": "true",
+      "vp9": "true",
+      "av1": "true",
+      "h264-hardware": "true"
+    },
+    "AudioDecoder": {
+      "aac": "true",
+      "opus": "true",
+      "flac": "true",
+      "mp3": "true"
+    },
+    "AudioEncoder": {
+      "aac": "true",
+      "opus": "true"
+    }
+  },
+  "keySystems": {
+    "clearkey": "supported;org.w3.clearkey",
+    "widevine": "supported;com.widevine.alpha",
+    "widevine-hardware": "error: NotSupportedError",
+    "playready": "error: NotSupportedError",
+    "fairplay": "error: NotSupportedError"
+  }
 }

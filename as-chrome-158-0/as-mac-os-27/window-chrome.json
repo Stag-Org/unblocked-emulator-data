@@ -28,32 +28,32 @@
         "requestTime": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 1797125149.592
+          "_$value": 1797726688.051
         },
         "startLoadTime": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 1797125149.592
+          "_$value": 1797726688.051
         },
         "commitLoadTime": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 1797125149.699
+          "_$value": 1797726688.332
         },
         "finishDocumentLoadTime": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 1797125149.741
+          "_$value": 1797726688.379
         },
         "finishLoadTime": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 1797125149.742
+          "_$value": 1797726688.379
         },
         "firstPaintTime": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 1797125149.78
+          "_$value": 1797726688.411
         },
         "firstPaintAfterLoadTime": {
           "_$type": "number",
@@ -94,7 +94,7 @@
       },
       "_$type": "function",
       "_$function": "function () { [native code] }",
-      "_$invocation": "{requestTime: 1797125149.592,startLoadTime: 1797125149.592,commitLoadTime: 1797125149.699,finishDocumentLoadTime: 1797125149.741,finishLoadTime: 1797125149.742,firstPaintTime: 1797125149.78,firstPaintAfterLoadTime: 0,navigationType: Other,wasFetchedViaSpdy: false,wasNpnNegotiated: true,npnNegotiatedProtocol: http/1.1,wasAlternateProtocolAvailable: false,connectionInfo: http/1.1}",
+      "_$invocation": "{requestTime: 1797726688.051,startLoadTime: 1797726688.051,commitLoadTime: 1797726688.332,finishDocumentLoadTime: 1797726688.379,finishLoadTime: 1797726688.379,firstPaintTime: 1797726688.411,firstPaintAfterLoadTime: 0,navigationType: Other,wasFetchedViaSpdy: false,wasNpnNegotiated: true,npnNegotiatedProtocol: http/1.1,wasAlternateProtocolAvailable: false,connectionInfo: http/1.1}",
       "_$isAsync": false,
       "_$flags": "cew",
       "_$value": "function () { [native code] }"
@@ -124,17 +124,17 @@
         "startE": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 1797125149592
+          "_$value": 1797726688051
         },
         "onloadT": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 1797125149741
+          "_$value": 1797726688379
         },
         "pageT": {
           "_$type": "number",
           "_$flags": "cew",
-          "_$value": 5249
+          "_$value": 5395.5999999940395
         },
         "tran": {
           "_$type": "number",
@@ -145,7 +145,7 @@
       },
       "_$type": "function",
       "_$function": "function () { [native code] }",
-      "_$invocation": "{startE: 1797125149592,onloadT: 1797125149741,pageT: 5249.100000008941,tran: 15}",
+      "_$invocation": "{startE: 1797726688051,onloadT: 1797726688379,pageT: 5395.5999999940395,tran: 15}",
       "_$isAsync": false,
       "_$flags": "cew",
       "_$value": "function () { [native code] }"

@@ -1018,40 +1018,15 @@
       "propertyName": "image"
     },
     {
-      "path": "window.Text.prototype",
-      "propertyName": "getDestinationInsertionPoints"
-    },
-    {
-      "path": "window.Element.prototype",
-      "propertyName": "createShadowRoot"
-    },
-    {
-      "path": "window.Element.prototype",
-      "propertyName": "getDestinationInsertionPoints"
-    },
-    {
-      "path": "window.Document.prototype",
-      "propertyName": "registerElement"
-    },
-    {
       "path": "window",
       "propertyName": "cdc_adoQpoasnfa76pfcZLmcfl"
-    },
-    {
-      "path": "window.HTMLLinkElement.prototype",
-      "propertyName": "import"
     }
   ],
   "modify": [
     {
       "path": "window.webkitRTCPeerConnection.startDiagnosticLogging",
       "propertyName": "_$invocation",
-      "property": "25d8389b-d437-4e01-b490-25340383471d"
-    },
-    {
-      "path": "window.webkitRTCPeerConnection.startDiagnosticLogging",
-      "propertyName": "_$otherInvocation.window.RTCPeerConnection.startDiagnosticLogging",
-      "property": "e2ee11e3-3adf-430b-8477-a753720eac48"
+      "property": "6ee179de-81a9-4272-89de-1d2c97ca7fa1"
     },
     {
       "path": "window.FeaturePolicy.prototype.allowedFeatures",
@@ -1071,7 +1046,7 @@
     {
       "path": "window.Temporal.Now.timeZoneId",
       "propertyName": "_$invocation",
-      "property": "America/Los_Angeles"
+      "property": "America/New_York"
     },
     {
       "path": "window.GPU.prototype.getPreferredCanvasFormat",
