@@ -932,10 +932,6 @@
   ],
   "remove": [
     {
-      "path": "window.HTMLAnchorElement.prototype",
-      "propertyName": "hrefTranslate"
-    },
-    {
       "path": "window",
       "propertyName": "cdc_adoQpoasnfa76pfcZLmcfl"
     }

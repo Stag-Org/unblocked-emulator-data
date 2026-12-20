@@ -1010,10 +1010,6 @@
   ],
   "remove": [
     {
-      "path": "window.HTMLAnchorElement.prototype",
-      "propertyName": "hrefTranslate"
-    },
-    {
       "path": "window.Notification.prototype",
       "propertyName": "image"
     },
